@@ -57,7 +57,7 @@ Service Bus (Fila)
 ## 📦 1. Clonar o projeto
 
 ```powershell
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/rrsantos1/desafio.git
 cd PriceSolution
 ```
 
